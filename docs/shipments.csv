@@ -1,0 +1,601 @@
+shipment_id,distance_km,weather,load_pct,promised_hours,delivery
+0,262,Storm,86,36,On time
+1,136,Rain,62,12,On time
+2,297,Rain,49,24,On time
+3,557,Clear,56,36,On time
+4,174,Clear,88,24,On time
+5,442,Storm,55,12,Late
+6,419,Rain,63,12,Late
+7,755,Rain,46,24,On time
+8,106,Storm,51,24,On time
+9,827,Storm,68,12,Late
+10,637,Clear,88,48,On time
+11,357,Rain,26,24,On time
+12,770,Rain,57,48,On time
+13,909,Clear,76,48,On time
+14,427,Storm,77,48,On time
+15,668,Clear,25,48,On time
+16,343,Clear,88,12,Late
+17,598,Rain,55,48,On time
+18,351,Clear,42,24,On time
+19,662,Clear,32,12,On time
+20,633,Clear,83,48,On time
+21,203,Rain,57,36,On time
+22,322,Clear,28,48,On time
+23,197,Clear,89,48,On time
+24,658,Rain,41,12,Late
+25,906,Storm,99,36,Late
+26,374,Clear,52,24,On time
+27,453,Clear,32,12,Late
+28,492,Clear,60,24,On time
+29,476,Rain,59,12,Late
+30,493,Storm,95,24,Late
+31,51,Rain,84,24,On time
+32,344,Storm,60,48,On time
+33,501,Storm,90,48,On time
+34,629,Clear,53,36,On time
+35,560,Clear,30,36,On time
+36,494,Rain,27,24,On time
+37,54,Clear,75,36,On time
+38,779,Rain,38,48,On time
+39,533,Clear,51,48,On time
+40,140,Rain,81,48,On time
+41,18,Clear,45,12,On time
+42,305,Rain,78,36,On time
+43,491,Rain,70,48,On time
+44,856,Rain,60,24,Late
+45,351,Storm,,24,On time
+46,794,Clear,91,24,Late
+47,847,Clear,61,36,On time
+48,669,Clear,69,24,On time
+49,636,Rain,70,12,Late
+50,309,Storm,98,12,Late
+51,638,Clear,25,48,On time
+52,240,Clear,43,48,On time
+53,405,Clear,78,36,On time
+54,819,Storm,,48,On time
+55,209,Rain,72,24,On time
+56,247,Rain,59,36,On time
+57,58,Clear,49,24,On time
+58,738,Rain,81,48,On time
+59,771,Storm,99,12,Late
+60,867,Clear,74,36,On time
+61,464,Storm,26,24,Late
+62,869,Rain,29,24,Late
+63,65,Storm,83,24,Late
+64,15,Storm,43,24,On time
+65,866,Clear,65,12,Late
+66,410,Clear,40,48,On time
+67,73,Storm,43,48,On time
+68,711,Storm,48,36,On time
+69,391,Rain,55,48,On time
+70,825,Clear,33,12,Late
+71,526,Clear,25,48,On time
+72,228,Clear,77,36,On time
+73,245,Clear,33,24,On time
+74,805,Storm,74,36,On time
+75,304,Clear,47,12,On time
+76,552,Clear,62,24,On time
+77,154,Clear,82,12,Late
+78,833,Clear,36,48,On time
+79,820,Rain,,24,Late
+80,112,Storm,72,36,On time
+81,173,Clear,37,12,On time
+82,841,Clear,84,36,On time
+83,123,Clear,94,36,On time
+84,364,Clear,41,36,On time
+85,765,Clear,89,36,On time
+86,104,Storm,42,12,Late
+87,512,Storm,81,12,Late
+88,503,Storm,45,36,On time
+89,881,Clear,70,36,On time
+90,21,Storm,100,48,On time
+91,153,Rain,68,48,On time
+92,831,Storm,57,48,On time
+93,663,Rain,99,36,On time
+94,540,Clear,30,24,On time
+95,63,Clear,32,48,On time
+96,379,Rain,69,36,On time
+97,416,Storm,35,48,On time
+98,15,Storm,98,36,On time
+99,337,Clear,79,12,On time
+100,677,Clear,79,48,On time
+101,82,Storm,73,36,On time
+102,763,Storm,82,12,Late
+103,194,Rain,83,12,Late
+104,129,Clear,84,12,Late
+105,380,Storm,50,24,Late
+106,837,Storm,60,12,Late
+107,343,Rain,45,24,On time
+108,413,Rain,78,24,On time
+109,580,Clear,76,48,On time
+110,695,Clear,44,36,On time
+111,869,Rain,81,48,On time
+112,668,Clear,48,12,Late
+113,62,Clear,58,48,On time
+114,822,Clear,61,48,On time
+115,894,Clear,65,36,On time
+116,750,Rain,70,24,On time
+117,197,Storm,74,12,Late
+118,452,Clear,78,36,On time
+119,359,Clear,89,12,Late
+120,685,Rain,31,36,On time
+121,252,Clear,39,48,On time
+122,799,Storm,53,48,On time
+123,363,Storm,41,12,Late
+124,293,Storm,,48,On time
+125,718,Clear,82,48,On time
+126,493,Rain,31,48,On time
+127,372,Clear,46,36,On time
+128,228,Clear,27,24,On time
+129,737,Rain,32,48,On time
+130,465,Storm,97,36,On time
+131,125,Clear,63,24,On time
+132,621,Clear,98,48,On time
+133,577,Storm,79,36,On time
+134,653,Storm,86,36,Late
+135,60,Clear,50,24,On time
+136,449,Clear,74,24,On time
+137,391,Clear,59,36,On time
+138,448,Clear,95,12,Late
+139,576,Clear,67,24,On time
+140,702,Rain,57,12,Late
+141,889,Rain,62,36,On time
+142,295,Storm,54,48,On time
+143,852,Clear,77,12,Late
+144,605,Clear,76,36,On time
+145,364,Rain,88,24,On time
+146,400,Rain,55,12,On time
+147,670,Rain,40,24,Late
+148,900,Clear,71,12,Late
+149,867,Clear,57,12,Late
+150,417,Clear,,24,On time
+151,402,Rain,31,12,Late
+152,21,Clear,85,24,On time
+153,885,Clear,76,48,On time
+154,522,Clear,80,36,On time
+155,86,Storm,29,24,On time
+156,737,Clear,84,12,Late
+157,401,Storm,49,24,Late
+158,836,Storm,58,24,Late
+159,500,Clear,74,12,Late
+160,701,Rain,70,12,Late
+161,271,Clear,55,24,On time
+162,578,Rain,60,48,On time
+163,117,Clear,64,48,On time
+164,395,Storm,89,36,On time
+165,784,Storm,36,36,On time
+166,116,Clear,26,12,On time
+167,432,Clear,92,12,Late
+168,337,Storm,58,12,Late
+169,243,Storm,78,12,Late
+170,717,Clear,93,36,On time
+171,435,Clear,30,24,On time
+172,389,Storm,79,24,On time
+173,777,Clear,93,36,On time
+174,689,Clear,43,48,On time
+175,294,Clear,38,48,On time
+176,431,Clear,66,24,On time
+177,227,Storm,27,48,On time
+178,134,Clear,31,24,On time
+179,212,Clear,95,12,Late
+180,700,Clear,87,12,Late
+181,225,Storm,97,24,Late
+182,137,Rain,42,36,On time
+183,520,Rain,93,24,Late
+184,94,Rain,31,48,On time
+185,793,Clear,39,36,On time
+186,545,Clear,27,12,Late
+187,452,Rain,32,36,On time
+188,433,Clear,80,36,On time
+189,202,Clear,88,12,On time
+190,714,Clear,56,12,Late
+191,556,Clear,53,24,On time
+192,679,Clear,41,36,On time
+193,278,Rain,70,48,On time
+194,320,Clear,48,36,On time
+195,419,Clear,69,12,On time
+196,19,Clear,78,24,On time
+197,72,Clear,70,24,On time
+198,384,Clear,50,36,On time
+199,673,Clear,46,24,On time
+200,629,Storm,72,24,Late
+201,738,Rain,95,12,Late
+202,547,Storm,85,24,Late
+203,731,Clear,72,12,Late
+204,533,Clear,91,12,Late
+205,284,Clear,69,12,Late
+206,613,Storm,46,48,On time
+207,144,Rain,38,48,On time
+208,518,Rain,46,12,Late
+209,67,Rain,75,36,On time
+210,81,Clear,32,36,On time
+211,634,Clear,87,24,On time
+212,570,Storm,78,24,Late
+213,776,Storm,70,12,Late
+214,473,Rain,73,48,On time
+215,237,Rain,98,24,Late
+216,268,Clear,88,24,On time
+217,813,Rain,44,48,On time
+218,144,Clear,38,36,On time
+219,440,Rain,65,24,On time
+220,798,Rain,48,36,On time
+221,694,Clear,41,36,On time
+222,243,Storm,60,12,Late
+223,32,Storm,98,36,On time
+224,291,Clear,71,24,On time
+225,331,Clear,67,36,On time
+226,904,Rain,78,36,On time
+227,461,Rain,77,36,On time
+228,130,Clear,63,24,On time
+229,601,Clear,55,36,On time
+230,623,Clear,42,12,On time
+231,671,Rain,50,12,Late
+232,185,Clear,65,24,On time
+233,165,Clear,28,36,On time
+234,784,Storm,65,48,On time
+235,720,Rain,89,12,Late
+236,309,Storm,47,24,Late
+237,638,Clear,44,24,On time
+238,223,Clear,84,12,Late
+239,470,Storm,100,48,On time
+240,16,Clear,92,48,On time
+241,817,Clear,100,48,On time
+242,114,Clear,63,48,On time
+243,402,Rain,26,12,Late
+244,615,Clear,58,36,On time
+245,586,Storm,97,24,Late
+246,13,Storm,69,48,On time
+247,554,Rain,53,24,On time
+248,295,Clear,25,48,On time
+249,488,Clear,35,36,On time
+250,557,Clear,,36,On time
+251,726,Storm,90,12,Late
+252,77,Storm,42,24,On time
+253,458,Rain,95,24,Late
+254,246,Rain,80,48,On time
+255,840,Clear,36,12,Late
+256,221,Rain,69,36,On time
+257,317,Rain,63,24,On time
+258,533,Storm,94,36,Late
+259,370,Storm,63,24,On time
+260,743,Clear,41,24,On time
+261,753,Storm,32,36,On time
+262,808,Clear,67,24,On time
+263,837,Storm,27,12,Late
+264,667,Storm,79,24,Late
+265,793,Clear,79,36,On time
+266,112,Rain,79,36,On time
+267,579,Rain,53,36,On time
+268,67,Storm,75,12,Late
+269,467,Clear,66,36,On time
+270,686,Clear,93,48,On time
+271,404,Rain,31,24,On time
+272,16,Storm,32,48,On time
+273,399,Rain,69,48,On time
+274,119,Storm,43,36,On time
+275,610,Rain,96,24,Late
+276,406,Rain,81,48,On time
+277,663,Storm,64,36,On time
+278,114,Clear,73,36,On time
+279,704,Clear,56,36,On time
+280,589,Rain,89,24,Late
+281,673,Storm,37,36,On time
+282,808,Storm,43,24,Late
+283,841,Rain,,24,Late
+284,22,Clear,27,24,On time
+285,668,Clear,95,12,Late
+286,895,Clear,46,12,Late
+287,870,Clear,73,24,On time
+288,774,Clear,45,24,On time
+289,458,Rain,34,36,On time
+290,73,Clear,,36,On time
+291,433,Rain,89,12,Late
+292,487,Clear,62,48,On time
+293,531,Clear,57,12,Late
+294,868,Rain,58,36,On time
+295,829,Clear,88,48,On time
+296,369,Rain,41,24,On time
+297,258,Clear,100,36,On time
+298,336,Clear,83,48,On time
+299,787,Clear,97,24,Late
+300,314,Clear,44,24,On time
+301,770,Clear,55,24,On time
+302,80,Storm,30,36,On time
+303,657,Rain,63,12,Late
+304,13,Clear,57,24,On time
+305,513,Rain,62,24,On time
+306,176,Storm,65,48,On time
+307,502,Rain,37,48,On time
+308,480,Storm,92,24,Late
+309,247,Storm,91,36,On time
+310,358,Storm,87,36,On time
+311,89,Rain,,48,On time
+312,376,Clear,64,48,On time
+313,825,Storm,26,12,Late
+314,181,Storm,30,48,On time
+315,814,Rain,57,12,Late
+316,622,Storm,58,36,Late
+317,141,Clear,36,36,On time
+318,796,Clear,99,48,On time
+319,240,Clear,56,12,On time
+320,538,Rain,74,12,Late
+321,295,Rain,70,36,On time
+322,350,Rain,52,24,On time
+323,363,Clear,42,48,On time
+324,497,Clear,43,24,On time
+325,382,Storm,38,48,On time
+326,509,Clear,53,36,On time
+327,577,Clear,81,48,On time
+328,852,Clear,90,36,On time
+329,440,Rain,66,36,On time
+330,527,Storm,96,36,Late
+331,322,Clear,55,36,On time
+332,498,Clear,95,48,On time
+333,501,Clear,48,12,Late
+334,642,Storm,,24,Late
+335,289,Clear,25,24,On time
+336,614,Rain,36,12,Late
+337,437,Clear,90,48,On time
+338,169,Rain,34,48,On time
+339,436,Rain,33,36,On time
+340,338,Rain,70,48,On time
+341,822,Rain,76,48,On time
+342,420,Clear,47,48,On time
+343,792,Clear,43,24,On time
+344,374,Storm,28,36,On time
+345,161,Clear,54,36,On time
+346,605,Clear,80,12,Late
+347,309,Clear,91,24,On time
+348,700,Clear,57,12,Late
+349,757,Rain,37,12,Late
+350,172,Clear,50,36,On time
+351,809,Rain,77,12,Late
+352,572,Clear,74,36,On time
+353,773,Storm,61,36,On time
+354,323,Clear,92,36,On time
+355,570,Clear,25,48,On time
+356,684,Storm,42,12,Late
+357,138,Storm,27,36,On time
+358,287,Storm,69,48,On time
+359,90,Storm,37,48,On time
+360,829,Clear,,48,On time
+361,464,Storm,75,36,On time
+362,501,Storm,68,12,Late
+363,500,Storm,46,36,On time
+364,602,Clear,98,24,On time
+365,105,Rain,27,24,On time
+366,785,Rain,73,24,On time
+367,63,Storm,28,48,On time
+368,257,Storm,53,12,Late
+369,804,Clear,52,12,Late
+370,530,Clear,77,36,On time
+371,311,Storm,77,12,Late
+372,736,Clear,95,24,Late
+373,851,Rain,,12,Late
+374,689,Clear,38,12,Late
+375,479,Clear,38,48,On time
+376,162,Storm,97,12,Late
+377,87,Storm,27,24,On time
+378,343,Rain,60,36,On time
+379,469,Clear,94,12,Late
+380,287,Clear,52,36,On time
+381,619,Clear,36,48,On time
+382,769,Clear,84,12,Late
+383,847,Clear,77,24,On time
+384,293,Clear,44,36,On time
+385,276,Clear,96,12,Late
+386,424,Clear,61,36,On time
+387,683,Clear,93,48,On time
+388,308,Clear,32,12,On time
+389,495,Rain,63,24,On time
+390,902,Rain,33,36,On time
+391,865,Clear,41,24,Late
+392,886,Clear,85,36,On time
+393,908,Clear,93,24,Late
+394,306,Clear,59,36,On time
+395,465,Storm,48,36,On time
+396,41,Rain,69,36,On time
+397,193,Rain,99,12,Late
+398,816,Clear,88,12,Late
+399,558,Clear,47,36,On time
+400,869,Rain,41,36,On time
+401,841,Clear,44,36,On time
+402,561,Rain,36,48,On time
+403,266,Clear,39,24,On time
+404,449,Rain,,24,On time
+405,835,Clear,62,48,On time
+406,720,Storm,81,36,Late
+407,597,Clear,97,36,On time
+408,375,Storm,88,12,Late
+409,639,Storm,60,24,Late
+410,737,Rain,35,24,On time
+411,596,Rain,99,36,On time
+412,316,Clear,98,48,On time
+413,732,Clear,57,36,On time
+414,65,Rain,48,24,On time
+415,540,Clear,58,12,On time
+416,352,Rain,97,24,Late
+417,446,Clear,33,12,Late
+418,322,Rain,87,24,Late
+419,814,Clear,41,48,On time
+420,629,Rain,99,36,On time
+421,766,Storm,50,12,Late
+422,466,Clear,98,12,Late
+423,606,Storm,53,48,On time
+424,124,Rain,89,36,On time
+425,279,Storm,33,36,On time
+426,329,Storm,58,24,Late
+427,394,Clear,69,36,On time
+428,215,Storm,83,12,Late
+429,65,Clear,36,12,On time
+430,298,Storm,83,48,On time
+431,275,Rain,53,36,On time
+432,66,Clear,64,12,On time
+433,305,Rain,39,24,On time
+434,875,Clear,77,48,On time
+435,187,Clear,58,24,On time
+436,725,Storm,73,48,On time
+437,867,Rain,52,24,On time
+438,341,Storm,86,36,On time
+439,416,Clear,34,36,On time
+440,435,Storm,92,24,Late
+441,531,Rain,71,12,Late
+442,412,Rain,83,36,On time
+443,558,Clear,55,12,Late
+444,710,Rain,73,12,Late
+445,467,Clear,35,48,On time
+446,239,Rain,80,24,On time
+447,342,Clear,44,48,On time
+448,319,Storm,60,36,On time
+449,161,Rain,35,36,On time
+450,23,Clear,64,24,On time
+451,563,Clear,60,36,On time
+452,189,Clear,38,12,On time
+453,533,Rain,61,24,On time
+454,511,Clear,43,48,On time
+455,148,Rain,81,24,On time
+456,716,Storm,41,48,On time
+457,608,Storm,76,12,Late
+458,698,Clear,93,24,Late
+459,312,Clear,51,12,On time
+460,460,Storm,54,36,On time
+461,850,Clear,,12,Late
+462,222,Rain,63,24,On time
+463,471,Rain,96,36,On time
+464,76,Rain,56,48,On time
+465,416,Storm,83,48,On time
+466,713,Storm,90,12,Late
+467,450,Clear,31,12,On time
+468,246,Clear,71,48,On time
+469,64,Storm,82,12,Late
+470,701,Clear,32,24,Late
+471,532,Rain,79,12,Late
+472,320,Storm,40,48,On time
+473,444,Rain,51,12,Late
+474,415,Clear,25,12,On time
+475,193,Storm,78,36,On time
+476,404,Storm,53,12,Late
+477,276,Clear,78,36,On time
+478,359,Rain,55,24,On time
+479,60,Storm,29,36,On time
+480,512,Clear,45,36,On time
+481,812,Clear,65,36,On time
+482,416,Storm,70,24,On time
+483,163,Clear,53,12,On time
+484,265,Rain,32,24,On time
+485,371,Clear,66,36,On time
+486,334,Clear,53,48,On time
+487,333,Rain,66,36,On time
+488,366,Rain,26,48,On time
+489,191,Clear,58,36,On time
+490,685,Clear,93,48,On time
+491,514,Storm,96,12,Late
+492,390,Clear,34,48,On time
+493,392,Rain,57,12,Late
+494,47,Storm,68,36,On time
+495,49,Clear,39,24,On time
+496,538,Rain,41,36,On time
+497,810,Storm,42,48,On time
+498,868,Rain,50,36,On time
+499,729,Clear,,12,Late
+500,458,Clear,71,48,On time
+501,388,Clear,58,48,On time
+502,882,Storm,68,48,On time
+503,405,Clear,48,24,On time
+504,567,Clear,46,36,On time
+505,862,Storm,85,12,Late
+506,464,Rain,,36,On time
+507,227,Rain,71,12,Late
+508,201,Storm,,36,On time
+509,625,Storm,52,36,On time
+510,395,Storm,95,36,On time
+511,140,Storm,81,48,On time
+512,694,Clear,43,12,Late
+513,742,Clear,59,24,On time
+514,96,Storm,71,12,Late
+515,274,Rain,30,12,On time
+516,846,Clear,59,48,On time
+517,779,Clear,82,24,Late
+518,617,Rain,82,24,Late
+519,803,Storm,64,36,Late
+520,21,Storm,70,48,On time
+521,880,Clear,49,48,On time
+522,33,Clear,94,36,On time
+523,221,Clear,35,48,On time
+524,154,Storm,56,24,On time
+525,456,Clear,94,48,On time
+526,109,Clear,94,48,On time
+527,277,Rain,48,48,On time
+528,642,Storm,80,48,On time
+529,436,Clear,50,12,On time
+530,640,Clear,71,12,Late
+531,226,Clear,40,12,On time
+532,875,Clear,32,12,Late
+533,159,Storm,98,48,On time
+534,520,Storm,96,36,Late
+535,470,Rain,77,24,On time
+536,590,Clear,88,48,On time
+537,415,Rain,25,36,On time
+538,240,Storm,73,36,On time
+539,598,Clear,35,12,Late
+540,230,Clear,41,48,On time
+541,800,Storm,,12,Late
+542,282,Storm,44,48,On time
+543,24,Storm,86,36,On time
+544,839,Clear,100,48,On time
+545,668,Clear,66,12,Late
+546,704,Clear,81,24,On time
+547,693,Rain,26,36,On time
+548,891,Rain,83,24,Late
+549,410,Storm,38,24,Late
+550,49,Rain,28,24,On time
+551,889,Clear,43,48,On time
+552,768,Clear,71,12,Late
+553,547,Clear,87,24,On time
+554,885,Clear,58,48,On time
+555,584,Clear,75,24,On time
+556,371,Clear,27,48,On time
+557,620,Clear,29,12,Late
+558,352,Rain,84,48,On time
+559,159,Storm,31,12,Late
+560,113,Clear,42,36,On time
+561,750,Clear,86,24,Late
+562,41,Clear,61,12,On time
+563,134,Clear,59,24,On time
+564,708,Clear,33,12,Late
+565,163,Storm,28,24,On time
+566,324,Clear,77,24,On time
+567,194,Rain,,36,On time
+568,748,Rain,34,48,On time
+569,817,Clear,25,24,On time
+570,279,Storm,58,12,Late
+571,538,Clear,56,36,On time
+572,297,Clear,,36,On time
+573,164,Rain,97,48,On time
+574,393,Clear,86,12,Late
+575,62,Storm,81,12,Late
+576,869,Clear,98,12,Late
+577,310,Clear,50,24,On time
+578,298,Storm,43,24,On time
+579,194,Storm,91,36,On time
+580,869,Clear,83,12,Late
+581,548,Clear,71,36,On time
+582,487,Rain,95,12,Late
+583,143,Rain,29,24,On time
+584,80,Clear,95,24,On time
+585,539,Storm,73,36,On time
+586,246,Clear,63,12,Late
+587,403,Clear,56,36,On time
+588,904,Rain,42,12,Late
+589,770,Rain,87,12,Late
+590,697,Clear,69,12,Late
+591,716,Clear,67,12,Late
+592,438,Clear,82,12,Late
+593,23,Storm,53,24,On time
+594,556,Clear,,24,On time
+595,555,Rain,54,36,On time
+596,702,Clear,97,48,On time
+597,98,Clear,82,36,On time
+598,433,Rain,91,48,On time
+599,344,Clear,87,36,On time

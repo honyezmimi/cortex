@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.json
+*.csv
+!docs/shipments.csv
+!docs/sales.csv
+.env

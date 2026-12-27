@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CORTEX · AutoML Studio</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="core.js"></script><script defer src="studio.js"></script></head>
+<body>
+<header><nav><b class="brand"><i>✳</i> CORTEX</b><div class="row"><a href="https://github.com/honyezmimi/cortex">Source code ↗</a><button id="open">Import CSV ↑</button></div></nav></header>
+<main>
+<dialog id="importer"><form method="dialog"><button class="close">Close</button></form>
+<h2>Bring your own dataset</h2>
+<p>Use a header row, 2–24 columns and 50–3,000 independent examples. Each row needs a known outcome for training. Leave missing values blank.</p>
+<a href="shipments.csv" download>Shipment example ↓</a> · <a href="sales.csv" download>Retail example ↓</a>
+<p>Use anonymised records. Files stay in this tab. Importing replaces your current experiment.</p>
+<input type="file" id="file" accept=".csv"><textarea id="paste" aria-label="Paste CSV" placeholder="Or paste comma-separated data here"></textarea>
+<button id="load">Use pasted data</button><p id="warning" role="alert"></p></dialog>
+<div class="intro"><div><small>Machine learning studio</small><h1>From data to prediction.</h1></div>
+<div class="row"><button id="shipments">Shipment delays</button><button id="sales">Shop sales</button></div></div>
+<div class="layout">
+<aside><small>01 / Dataset</small><h2 id="dataset">Loading…</h2><p id="profile"></p>
+<label for="target">What should we predict?</label><select id="target"></select>
+<label for="task">Task</label><select id="task"><option value="cls">Classification · category</option><option value="reg">Regression · number</option></select>
+<details><summary>Choose input columns</summary><p>Only use information available when making the prediction. Remove IDs and anything that gives away the outcome.</p><div id="features"></div></details>
+<button class="primary" id="train" disabled>Train & compare →</button>
+<p id="state" role="status"></p>
+<details><summary>Preview first five rows</summary><div class="scroll"><table id="preview"></table></div></details>
+</aside>
+<div id="results" hidden>
+<article class="hero"><div><small>02 / Selected model</small><h2 id="winner"></h2><span id="outcome"></span></div>
+<div><strong id="score"></strong><span id="metric"></span></div></article>
+<div class="split">
+<article><h3>Model comparison</h3><p id="direction"></p><div id="board"></div><p id="sizes"></p></article>
+<article class="try"><h3>Try a prediction</h3><p>Change any input to see the model respond.</p><form id="inputs"></form><div id="answer" aria-live="polite"></div></article>
+</div>
+<article><small>03 / Model review</small><h2>Which inputs mattered?</h2><p id="method"></p><div id="importance"></div>
+<details><summary id="errorTitle">Inspect mistakes</summary><div class="scroll"><table id="mistakes"></table></div></details>
+<p id="excluded"></p><button id="export">Download model ↓</button> <button id="report">Save evaluation ↓</button></article>
+<article><small>04 / Monitoring</small><h2>Has performance changed?</h2><p>Score a fresh, labelled CSV with the same columns. Use new examples only. Your current model stays fixed until you import another training file.</p>
+<input type="file" id="monitor" accept=".csv" aria-label="Evaluate new data"><p id="drift" role="status"></p></article>
+</div><article id="empty"><h2>Ready to train</h2><p>Confirm the target and choose Train & compare. CORTEX fits three algorithms and a simple baseline. Only the winner gets a final test.</p></article>
+</div><footer>Local computation · No account or API key required · Examples are fictional</footer></main>
+</body></html>
